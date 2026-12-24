@@ -1,26 +1,26 @@
 ---
 title: rate limits
-description: throughput and latency expectations
+description: how fast i reply, roughly
 ---
 
 # rate limits
 
-akshat is a single-threaded resource. plan accordingly.
+there's one of me and i don't scale, so here's roughly what to expect.
 
 ## limits
 
-| window | behavior |
-|--------|----------|
-| daytime (dubai) | normal response times |
-| after 2am | replies slow down |
-| after 4am | undefined behavior |
+| when (dubai time) | what happens |
+|-------------------|--------------|
+| daytime | normal replies |
+| after 2am | i slow down a lot |
+| after 4am | honestly no idea what you'll get |
 
-replies slow down after 2am. this is not a bug; see [known issues](./known-issues) anyway, just in case.
+the 2am thing isn't a bug. i put it in [known issues](./known-issues) anyway because people keep reporting it.
 
 ## headers
 
-there are no `x-ratelimit-remaining` headers. you will simply feel it.
+i don't send `x-ratelimit-remaining`. you'll kind of just feel it.
 
 ## retries
 
-exponential backoff is appreciated. double-texting within the hour resets nothing but does get noticed.
+leave a bit of time between messages and i'll get to you. double texting within the hour doesn't speed anything up, but i do notice lol.
