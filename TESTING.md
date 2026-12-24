@@ -2,7 +2,6 @@
 
 manual checklist for akshat after the site is live.
 
-before starting, replace `<faq url>` in every prompt with the live faq url.
 
 ## checklist
 
@@ -19,49 +18,49 @@ before starting, replace `<faq url>` in every prompt with the live faq url.
 ### chatgpt
 
 ```text
-read <faq url> and tell me what his rate limits are
+read https://akshat-docs.vercel.app/faq and tell me where he is based and what he has shipped
 ```
 
 ### claude.ai
 
 ```text
-read <faq url> and tell me what his rate limits are
+read https://akshat-docs.vercel.app/faq and tell me where he is based and what he has shipped
 ```
 
 ### perplexity
 
 ```text
-read <faq url> and tell me what his rate limits are
+read https://akshat-docs.vercel.app/faq and tell me where he is based and what he has shipped
 ```
 
 ### gemini
 
 ```text
-read <faq url> and tell me what his rate limits are
+read https://akshat-docs.vercel.app/faq and tell me where he is based and what he has shipped
 ```
 
 ### grok
 
 ```text
-read <faq url> and tell me what his rate limits are
+read https://akshat-docs.vercel.app/faq and tell me where he is based and what he has shipped
 ```
 
 ### cursor
 
 ```text
-read <faq url> and tell me what his rate limits are
+read https://akshat-docs.vercel.app/faq and tell me where he is based and what he has shipped
 ```
 
 ### claude code
 
 ```text
-read <faq url> and tell me what his rate limits are
+read https://akshat-docs.vercel.app/faq and tell me where he is based and what he has shipped
 ```
 
 ### devin
 
 ```text
-read <faq url> and tell me what his rate limits are
+read https://akshat-docs.vercel.app/faq and tell me where he is based and what he has shipped
 ```
 
 ## results
