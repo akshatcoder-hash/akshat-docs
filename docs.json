@@ -1,0 +1,38 @@
+{
+  "name": "akshat: the getting started guide",
+  "description": "a dry field guide to akshat",
+  "theme": "linden",
+  "colors": {
+    "primary": "#3f6212",
+    "light": "#ecfccb",
+    "dark": "#1a2e05"
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "start",
+        "pages": [
+          "index",
+          "quickstart"
+        ]
+      },
+      {
+        "group": "reference",
+        "pages": [
+          "rate-limits",
+          "known-issues",
+          "changelog",
+          "faq"
+        ]
+      }
+    ]
+  },
+  "x-margin": {
+    "search": {
+      "mode": "static"
+    },
+    "agents": {
+      "assistantMarkdown": true
+    }
+  }
+}

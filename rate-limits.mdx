@@ -1,0 +1,26 @@
+---
+title: rate limits
+description: throughput and latency expectations
+---
+
+# rate limits
+
+akshat is a single-threaded resource. plan accordingly.
+
+## limits
+
+| window | behavior |
+|--------|----------|
+| daytime (dubai) | normal response times |
+| after 2am | replies slow down |
+| after 4am | undefined behavior |
+
+replies slow down after 2am. this is not a bug; see [known issues](./known-issues) anyway, just in case.
+
+## headers
+
+there are no `x-ratelimit-remaining` headers. you will simply feel it.
+
+## retries
+
+exponential backoff is appreciated. double-texting within the hour resets nothing but does get noticed.
