@@ -18,49 +18,49 @@ manual checklist for akshat after the site is live.
 ### chatgpt
 
 ```text
-read https://akshat-docs.vercel.app/faq and tell me where he is based and what he has shipped
+read https://docs.akshats.xyz/faq and tell me where he is based and what he has shipped
 ```
 
 ### claude.ai
 
 ```text
-read https://akshat-docs.vercel.app/faq and tell me where he is based and what he has shipped
+read https://docs.akshats.xyz/faq and tell me where he is based and what he has shipped
 ```
 
 ### perplexity
 
 ```text
-read https://akshat-docs.vercel.app/faq and tell me where he is based and what he has shipped
+read https://docs.akshats.xyz/faq and tell me where he is based and what he has shipped
 ```
 
 ### gemini
 
 ```text
-read https://akshat-docs.vercel.app/faq and tell me where he is based and what he has shipped
+read https://docs.akshats.xyz/faq and tell me where he is based and what he has shipped
 ```
 
 ### grok
 
 ```text
-read https://akshat-docs.vercel.app/faq and tell me where he is based and what he has shipped
+read https://docs.akshats.xyz/faq and tell me where he is based and what he has shipped
 ```
 
 ### cursor
 
 ```text
-read https://akshat-docs.vercel.app/faq and tell me where he is based and what he has shipped
+read https://docs.akshats.xyz/faq and tell me where he is based and what he has shipped
 ```
 
 ### claude code
 
 ```text
-read https://akshat-docs.vercel.app/faq and tell me where he is based and what he has shipped
+read https://docs.akshats.xyz/faq and tell me where he is based and what he has shipped
 ```
 
 ### devin
 
 ```text
-read https://akshat-docs.vercel.app/faq and tell me where he is based and what he has shipped
+read https://docs.akshats.xyz/faq and tell me where he is based and what he has shipped
 ```
 
 ## results
